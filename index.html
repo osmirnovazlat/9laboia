@@ -1,0 +1,124 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Company</title>
+    <link rel="stylesheet" href="reset.css"/>
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <div class="logo">
+                <img src="logo.png" alt="logo"> 
+            </div>
+            <div class="hero-content">
+                <div class="hero-text animate__animated animate__backInUp">
+                    <h1 class="hero-tittle">
+                        С помощью нас <br>
+                        вы сможете создать то, о чем <br>
+                        <span class="hero-span">желаете!</span>
+                    </h1>
+                    <p class="hero-description">
+                        Наши возможности + опыт позволяет Вам достичь <br>
+                        огромного успеха. Мы верим в вас! И знаем это на <br>
+                        все 100%. Вас не остановить!
+                    </p>
+                    <button class="cta-button" id="colorChanger">Узнать больше...</button>
+                </div>
+                <div class="hero-image">
+                    <img src="header-img.png" alt="tel" class="animate__animated animate__jello" id="movingImage">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="feature">
+        <div class="class">
+            <h2 class="features-tittle">Что Вам необходимо?</h2>
+            <div class="grid">
+                <div class="grid-item">
+                    <div class="img">
+                        <img src="f3.png" alt="first">
+                    </div>
+                    <h3 class="grid-block">Первый блок</h3>
+                    <p class="grid-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                </div>
+                <div class="grid-item">
+                    <div class="img">
+                        <img src="f4.png" alt="second">
+                    </div>
+                    <h3 class="grid-block">Второй блок</h3>
+                    <p class="grid-text">Lorem ipsum dolor sit amet consectetur adipisicing elit?</p>
+                </div>
+                <div class="grid-item">
+                    <div class="img">
+                        <img src="f5.png" alt="third">
+                    </div>
+                    <h3 class="grid-block">Третий блок</h3>
+                    <p class="grid-text">Lorem ipsum dolor sit amet consectetur adipisicing elit!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="forma" id="productFormSection">
+        <div class="container">
+            <h2 class="forma-tittle">Форма заказа продукта или услуги</h2>
+            <form id="productForm" class="form" novalidate>
+                <p><input type="text" name="fullname" placeholder="ФИО" id="fullname"></p>
+                <p><input type="email" name="email" placeholder="E-mail" id="email"></p>
+                <p><input type="tel" name="phone" placeholder="Телефон" id="phone"></p>
+                <p>
+                    <select name="service" id="service">
+                        <option value="">Выберите услугу</option>
+                        <option value="consultation">Консультация</option>
+                        <option value="development">Разработка</option>
+                        <option value="design">Дизайн</option>
+                        <option value="support">Поддержка</option>
+                    </select>
+                </p>
+                <p><textarea name="message" placeholder="Дополнительная информация" id="message" rows="3"></textarea></p>
+                <button type="submit" class="send">Заказать услугу</button>
+            </form>
+            <div id="formResult" class="form-result"></div>
+        </div>
+    </section>
+
+    <section class="forma">
+        <div class="container">
+            <h2 class="forma-tittle">Форма заказа обратного звонка</h2>
+            <form id="callbackForm" class="form">
+                <p><input type="text" name="name" placeholder="Имя" required minlength="2" maxlength="50"
+                        pattern="^[А-Яа-яЁёA-Za-z\s-]+$" title="Пожалуйста, введите ваше имя (буквы, пробел, дефис)"></p>
+                <p><input type="email" name="email" placeholder="Укажите свой E-mail" required
+                        title="Пожалуйста, введите корректный email адрес"></p>
+                <p><input type="tel" name="phone" placeholder="Телефон" required
+                        pattern="^[\+]?[0-9\s\-\(\)]{10,}$" title="Пожалуйста, введите корректный номер телефона"></p>
+                <p><input type="text" name="topic" placeholder="Какая тема Вас интересует?" required
+                        minlength="5" maxlength="100" title="Пожалуйста, введите тему (5-100 символов)"></p>
+                <button type="submit" class="send">Отправить вопрос!</button>
+            </form>
+        </div>
+    </section>
+
+    <div id="callbackModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Данные формы обратного звонка</h3>
+            <div id="modalData"></div>
+            <button id="closeModal" class="send">Закрыть</button>
+        </div>
+    </div>
+
+    <section class="fut-content">
+        <div class="fut">
+            <h3 class="footer">ⒸВсе на этом сайте защищено</h3>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
